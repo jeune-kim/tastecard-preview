@@ -1,8 +1,0 @@
-# Stage 4A.3 — roster policy preview
-Stage 4A.2 cumulative baseline, based on STAGE4A1-INTEGRATION.md and STAGE4A2-INTEGRATION.md. Latest owner decision supersedes hide_cards only for room attendance visibility. No GitHub or database writes.
-
-Mock-only demoRoom.roster(slug) returns displayName and access (visible / blocked_by_me / unavailable) for members only. Card endpoint remains filtered in both directions. The roster does not contain contact, allergy, handle, card, or profile links. Existing member count stays unchanged. UI displays own block label only to blocker; other direction gets generic unavailable. No changes to network block or Archive behavior. Names may allow inference; no notification.
-
-Pickle: implement a separate membership-authorized server roster projection, using room display name rather than global search identity. Return generic unavailable for all non-readable cards, not only incoming blocks. Never expose reverse-block flag. Keep card/contact/allergy RLS and stats/copy filters intact. Proposed host flag roster_only requires agreement; existing block response remains hide_cards in mock for backward compatibility. Do not wire demoRoom to production. Requery roster and cards on membership/block changes and foreground; ensure account/session epoch guard and fail closed. Actual server, consent edge cases, production stats, realtime delivery, all mutation feedback, and edit/share remain unverified. Existing 4A.2 integration notes remain applicable except roster policy. No main merge or production DB change.
-
-Tests rerun: 71 Node cases and one Chromium end-to-end scenario (bilateral archive deletion, status filter, roster names and directional labels, unchanged count). User review pending; do not send to Pickle until approved.
