@@ -1,0 +1,2 @@
+# Stage 4A.4 검수 후보
+기존 4A.3 ZIP + 중단된 4A.4 HTML의 인라인 모듈을 동기화. 모임 생성/참여는 인앱 폼, 성공 시 모임방 이동 및 상태 메시지. 검색은 form submit 버튼/Enter. 명함첩 진입 검증. 기존 roster_only 정책 유지. 테스트: Node 71, Chromium 3 viewport + 양방향 Archive 시나리오 1. 실제 파일 URL은 실행 환경 정책으로 차단되어 HTML 원문 set_content 사용. Safari 실기기, 전체 버튼 전수, 실제 서버/Realtime, 명함 편집/공유/인증은 미검증. 가상 모임은 메모리만 사용하며 새로고침하면 초기화. main/운영 DB 변경 없음. 온라인 배포용 index.html은 별도 사이트에만 올릴 것. 공개 호스팅 승인 전 배포하지 않음.

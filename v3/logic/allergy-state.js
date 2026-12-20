@@ -1,0 +1,5 @@
+(function(g,f){const a=f();if(typeof module==='object'&&module.exports)module.exports=a;else(g.TasteCardV3 ||= {}).AllergyState=a;})(typeof window!=='undefined'?window:globalThis,function(){'use strict';
+function project(status,items,allowed,collected){if(allowed!==true||collected!==true)return {state:'not_disclosed'};if(status==='none'&&Array.isArray(items)&&items.length===0)return {state:'explicit_none'};if(status==='listed'&&Array.isArray(items)&&items.length&&items.every(x=>typeof x==='string'&&x.trim()))return {state:'disclosed',items:items.slice()};return {state:'not_disclosed'};}
+function label(a){return a?.state==='explicit_none'?'없음':a?.state==='disclosed'&&a.items?.length?a.items.join(', '):'미공개';}
+function aggregate(values){const result={disclosed:0,explicit_none:0,not_disclosed:0};for(const a of values){const k=a?.state==='explicit_none'?'explicit_none':a?.state==='disclosed'&&a.items?.length?'disclosed':'not_disclosed';result[k]++;}return result;}
+return {project,label,aggregate};});

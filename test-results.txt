@@ -1,0 +1,440 @@
+TAP version 13
+# Subtest: minimal before approval
+ok 1 - minimal before approval
+  ---
+  duration_ms: 2.773564
+  type: 'test'
+  ...
+# Subtest: pending preview scoped and no reciprocal grant
+ok 2 - pending preview scoped and no reciprocal grant
+  ---
+  duration_ms: 2.278148
+  type: 'test'
+  ...
+# Subtest: cancel and reject clear preview
+ok 3 - cancel and reject clear preview
+  ---
+  duration_ms: 0.609618
+  type: 'test'
+  ...
+# Subtest: duplicate and self rejected
+ok 4 - duplicate and self rejected
+  ---
+  duration_ms: 1.962874
+  type: 'test'
+  ...
+# Subtest: block clears pending and prevents access
+ok 5 - block clears pending and prevents access
+  ---
+  duration_ms: 0.495295
+  type: 'test'
+  ...
+# Subtest: temporary disclosure revocation
+ok 6 - temporary disclosure revocation
+  ---
+  duration_ms: 0.290317
+  type: 'test'
+  ...
+# Subtest: allergy none false without collection
+ok 7 - allergy none false without collection
+  ---
+  duration_ms: 2.096045
+  type: 'test'
+  ...
+# Subtest: allergy none true without collection
+ok 8 - allergy none true without collection
+  ---
+  duration_ms: 0.136165
+  type: 'test'
+  ...
+# Subtest: allergy listed false without collection
+ok 9 - allergy listed false without collection
+  ---
+  duration_ms: 0.188484
+  type: 'test'
+  ...
+# Subtest: allergy listed true without collection
+ok 10 - allergy listed true without collection
+  ---
+  duration_ms: 0.12598
+  type: 'test'
+  ...
+# Subtest: allergy unknown false without collection
+ok 11 - allergy unknown false without collection
+  ---
+  duration_ms: 0.110336
+  type: 'test'
+  ...
+# Subtest: allergy unknown true without collection
+ok 12 - allergy unknown true without collection
+  ---
+  duration_ms: 0.096465
+  type: 'test'
+  ...
+# Subtest: allergy null false without collection
+ok 13 - allergy null false without collection
+  ---
+  duration_ms: 0.294253
+  type: 'test'
+  ...
+# Subtest: allergy null true without collection
+ok 14 - allergy null true without collection
+  ---
+  duration_ms: 0.125028
+  type: 'test'
+  ...
+# Subtest: hidden none stays hidden
+ok 15 - hidden none stays hidden
+  ---
+  duration_ms: 0.413112
+  type: 'test'
+  ...
+# Subtest: explicit none
+ok 16 - explicit none
+  ---
+  duration_ms: 0.567424
+  type: 'test'
+  ...
+# Subtest: contradictory none fails closed
+ok 17 - contradictory none fails closed
+  ---
+  duration_ms: 0.19924
+  type: 'test'
+  ...
+# Subtest: listed empty fails closed
+ok 18 - listed empty fails closed
+  ---
+  duration_ms: 0.12571
+  type: 'test'
+  ...
+# Subtest: listed valid
+ok 19 - listed valid
+  ---
+  duration_ms: 0.196886
+  type: 'test'
+  ...
+# Subtest: aggregate separate
+ok 20 - aggregate separate
+  ---
+  duration_ms: 0.177507
+  type: 'test'
+  ...
+# Subtest: accept
+ok 21 - accept
+  ---
+  duration_ms: 0.141603
+  type: 'test'
+  ...
+# Subtest: accept wrong actor
+ok 22 - accept wrong actor
+  ---
+  duration_ms: 0.248474
+  type: 'test'
+  ...
+# Subtest: accept terminal
+ok 23 - accept terminal
+  ---
+  duration_ms: 0.127432
+  type: 'test'
+  ...
+# Subtest: reject
+ok 24 - reject
+  ---
+  duration_ms: 0.112099
+  type: 'test'
+  ...
+# Subtest: reject wrong actor
+ok 25 - reject wrong actor
+  ---
+  duration_ms: 0.088173
+  type: 'test'
+  ...
+# Subtest: reject terminal
+ok 26 - reject terminal
+  ---
+  duration_ms: 0.080902
+  type: 'test'
+  ...
+# Subtest: cancel
+ok 27 - cancel
+  ---
+  duration_ms: 0.108503
+  type: 'test'
+  ...
+# Subtest: cancel wrong actor
+ok 28 - cancel wrong actor
+  ---
+  duration_ms: 0.093171
+  type: 'test'
+  ...
+# Subtest: cancel terminal
+ok 29 - cancel terminal
+  ---
+  duration_ms: 0.089875
+  type: 'test'
+  ...
+# Subtest: expire
+ok 30 - expire
+  ---
+  duration_ms: 0.078408
+  type: 'test'
+  ...
+# Subtest: expire wrong actor
+ok 31 - expire wrong actor
+  ---
+  duration_ms: 0.090666
+  type: 'test'
+  ...
+# Subtest: expire terminal
+ok 32 - expire terminal
+  ---
+  duration_ms: 0.084187
+  type: 'test'
+  ...
+# Subtest: default permissions off
+ok 33 - default permissions off
+  ---
+  duration_ms: 0.17938
+  type: 'test'
+  ...
+# Subtest: blocked hidden
+ok 34 - blocked hidden
+  ---
+  duration_ms: 0.118238
+  type: 'test'
+  ...
+# Subtest: incoming alone does not imply following
+ok 35 - incoming alone does not imply following
+  ---
+  duration_ms: 0.091898
+  type: 'test'
+  ...
+# Subtest: valid abc
+ok 36 - valid abc
+  ---
+  duration_ms: 0.154272
+  type: 'test'
+  ...
+# Subtest: valid a_1
+ok 37 - valid a_1
+  ---
+  duration_ms: 0.114673
+  type: 'test'
+  ...
+# Subtest: valid aaaaaaaaaaaaaaaaaaaaaaaa
+ok 38 - valid aaaaaaaaaaaaaaaaaaaaaaaa
+  ---
+  duration_ms: 0.097026
+  type: 'test'
+  ...
+# Subtest: invalid "ab"
+ok 39 - invalid "ab"
+  ---
+  duration_ms: 0.086049
+  type: 'test'
+  ...
+# Subtest: invalid "ABC"
+ok 40 - invalid "ABC"
+  ---
+  duration_ms: 0.062384
+  type: 'test'
+  ...
+# Subtest: invalid "a-b"
+ok 41 - invalid "a-b"
+  ---
+  duration_ms: 0.049074
+  type: 'test'
+  ...
+# Subtest: invalid "aaaaaaaaaaaaaaaaaaaaaaaaa"
+ok 42 - invalid "aaaaaaaaaaaaaaaaaaaaaaaaa"
+  ---
+  duration_ms: 0.046861
+  type: 'test'
+  ...
+# Subtest: invalid "a@b"
+ok 43 - invalid "a@b"
+  ---
+  duration_ms: 1.024682
+  type: 'test'
+  ...
+# Subtest: invalid "abc\\n"
+ok 44 - invalid "abc\\n"
+  ---
+  duration_ms: 0.07993
+  type: 'test'
+  ...
+# Subtest: name whitespace
+ok 45 - name whitespace
+  ---
+  duration_ms: 0.455446
+  type: 'test'
+  ...
+# Subtest: private memo filter
+ok 46 - private memo filter
+  ---
+  duration_ms: 0.533112
+  type: 'test'
+  ...
+# Subtest: multi group AND
+ok 47 - multi group AND
+  ---
+  duration_ms: 0.180151
+  type: 'test'
+  ...
+# Subtest: handle
+ok 48 - handle
+  ---
+  duration_ms: 0.138118
+  type: 'test'
+  ...
+# Subtest: directory removal targets correct follower
+ok 49 - directory removal targets correct follower
+  ---
+  duration_ms: 5.231684
+  type: 'test'
+  ...
+# Subtest: private notes and multiple groups
+ok 50 - private notes and multiple groups
+  ---
+  duration_ms: 1.529872
+  type: 'test'
+  ...
+# Subtest: search minimal identity and blocked exclusion
+ok 51 - search minimal identity and blocked exclusion
+  ---
+  duration_ms: 0.844621
+  type: 'test'
+  ...
+# Subtest: archive consent, private snapshot, no sensitive fields
+ok 52 - archive consent, private snapshot, no sensitive fields
+  ---
+  duration_ms: 7.290813
+  type: 'test'
+  ...
+# Subtest: no consent no archive
+ok 53 - no consent no archive
+  ---
+  duration_ms: 0.40514
+  type: 'test'
+  ...
+# Subtest: block deletes both archives, unblock never restores
+ok 54 - block deletes both archives, unblock never restores
+  ---
+  duration_ms: 1.000706
+  type: 'test'
+  ...
+# Subtest: withdraw archive consent purges snapshots
+ok 55 - withdraw archive consent purges snapshots
+  ---
+  duration_ms: 1.320989
+  type: 'test'
+  ...
+# Subtest: source membership and pending view
+ok 56 - source membership and pending view
+  ---
+  duration_ms: 0.844741
+  type: 'test'
+  ...
+# Subtest: allergy collection withdrawal rejects grant
+ok 57 - allergy collection withdrawal rejects grant
+  ---
+  duration_ms: 0.294103
+  type: 'test'
+  ...
+# Subtest: outgoing pending and approved relationship
+ok 58 - outgoing pending and approved relationship
+  ---
+  duration_ms: 4.917491
+  type: 'test'
+  ...
+# Subtest: bilateral archive block including tombstones
+ok 59 - bilateral archive block including tombstones
+  ---
+  duration_ms: 1.371404
+  type: 'test'
+  ...
+# Subtest: withdrawal leaves anonymous tombstone
+ok 60 - withdrawal leaves anonymous tombstone
+  ---
+  duration_ms: 1.188869
+  type: 'test'
+  ...
+# Subtest: room block bilateral, third party unaffected, member count fixed, unblock
+ok 61 - room block bilateral, third party unaffected, member count fixed, unblock
+  ---
+  duration_ms: 3.38179
+  type: 'test'
+  ...
+# Subtest: history 90 days, terminal intro removed, status counts
+ok 62 - history 90 days, terminal intro removed, status counts
+  ---
+  duration_ms: 1.072203
+  type: 'test'
+  ...
+# Subtest: group-only private record survives unblock and can be removed
+ok 63 - group-only private record survives unblock and can be removed
+  ---
+  duration_ms: 0.682618
+  type: 'test'
+  ...
+# Subtest: both preserved archives disappear on block
+ok 64 - both preserved archives disappear on block
+  ---
+  duration_ms: 2.207342
+  type: 'test'
+  ...
+# Subtest: roster only, directional labels, no sensitive data, third party and nonmember
+ok 65 - roster only, directional labels, no sensitive data, third party and nonmember
+  ---
+  duration_ms: 3.025314
+  type: 'test'
+  ...
+# Subtest: name opt out preserves handle search
+ok 66 - name opt out preserves handle search
+  ---
+  duration_ms: 2.997852
+  type: 'test'
+  ...
+# Subtest: reject cooldown 30 days
+ok 67 - reject cooldown 30 days
+  ---
+  duration_ms: 1.634851
+  type: 'test'
+  ...
+# Subtest: expiry removes intro and denies approval
+ok 68 - expiry removes intro and denies approval
+  ---
+  duration_ms: 0.376487
+  type: 'test'
+  ...
+# Subtest: archive consent version and confirmed removal
+ok 69 - archive consent version and confirmed removal
+  ---
+  duration_ms: 1.797124
+  type: 'test'
+  ...
+# Subtest: atomic save rejects invalid group without note change
+ok 70 - atomic save rejects invalid group without note change
+  ---
+  duration_ms: 0.776709
+  type: 'test'
+  ...
+# Subtest: gatherings membership and invalidation unsubscribe
+ok 71 - gatherings membership and invalidation unsubscribe
+  ---
+  duration_ms: 0.903369
+  type: 'test'
+  ...
+1..71
+# tests 71
+# suites 0
+# pass 71
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 262.075274
+PASS 390px create/join feedback, directory, search Enter/button, navigation
+PASS 820px create/join feedback, directory, search Enter/button, navigation
+PASS 1280px create/join feedback, directory, search Enter/button, navigation
+PASS mobile bilateral archive deletion, room count and card hiding, status filter

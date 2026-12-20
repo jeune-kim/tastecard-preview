@@ -1,0 +1,8 @@
+# Stage 4A.2 integration handoff
+Cumulative Stage 4A.1 ZIP plus local frontend changes. No GitHub or DB writes. Sources: STAGE4A1-INTEGRATION.md and STAGE4A2-INTEGRATION.md.
+- IntegrationSettings calls host.openGatheringCreate(), openJoinGathering(), openGathering(slug). Preview implements synthetic room operations only; production host must wire existing app.js bridge. demoRoom is mock-only, never a production RPC.
+- Mock room reads exclude both directions of blocks; memberCount unchanged; unblock restores room visibility subject to production consent. Preview room does not implement aggregate statistics or real consent forms. Existing production room header and stats must be corrected in host app, using server memberCount and visible cards only. No k=3 policy assumed.
+- Requests status/counts, 90-day terminal history, 30-day retry, search relationship, private records nullable note/groups and removeFromGroup. Mock pruning on read, production cron separate.
+- Preview subscribes to invalidation, focus and visibility; debounced 80ms, detail epoch guard. Production shell must adopt equivalent lifecycle and account isolation; raw Realtime payload security and actual delivery unverified. No guarantee of instantaneous remote revocation.
+- Tests: 70 Node cases, two Chromium mobile scenarios. Prior Stage41 locator adjusted for new filter. No real server, iOS, Android, OTP, CI or Kakao image sharing test. Existing edit/share/account callbacks still placeholders in preview. Some mutation feedback remains inherited; not a comprehensive audit. No full parity claim.
+- Production host should supply actual viewer/session, navigation, toast, confirm and sanitized invalidation; do not use mock demoRoom. Do not merge main or deploy without approval.
